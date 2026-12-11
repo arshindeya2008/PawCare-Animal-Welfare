@@ -1,0 +1,201 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare - Volunteer Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="volunteer-form-page">
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="header">
+
+        <div class="navbar">
+
+            <a href="PAWCARE.HTML" class="logo">
+                <img src="logo.jpeg" alt="PawCare Logo" width="50" height="50">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="PAWCARE.HTML">Home</a></li>
+                <li><a href="adopt.html">Adopt 🐶</a></li>
+                <li><a href="rescue.html">Rescue 🐾</a></li>
+                <li><a href="volunteer.html" class="active">Volunteer 💚</a></li>
+            </ul>
+
+        </div>
+
+    </header>
+
+    <!-- REGISTRATION FORM -->
+    <main class="volunteer-form-container">
+
+        <div class="volunteer-form-heading">
+
+            <h1>Volunteer Registration Form 🐾</h1>
+
+            <p>
+                Be a part of PawCare and help us create a safer and happier
+                world for animals. Every helping hand makes a difference! ❤️
+            </p>
+
+        </div>
+
+        <form action="thanks.html" method="get">
+
+            <!-- PERSONAL INFORMATION -->
+            <fieldset>
+
+                <legend>👤 Personal Information</legend>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number">
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+
+                <p class="form-question">Gender:</p>
+
+                <div class="option-group">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                    <label><input type="radio" name="gender" value="Other"> Other</label>
+                </div>
+
+            </fieldset>
+
+            <!-- AREAS OF INTEREST -->
+            <fieldset>
+
+                <legend>❤️ Areas of Interest</legend>
+
+                <p class="form-question">
+                    Select the activities you would like to participate in:
+                </p>
+
+                <div class="option-list">
+                    <label><input type="checkbox" name="interest" value="Rescue"> Rescue Support</label>
+                    <label><input type="checkbox" name="interest" value="Feeding"> Feeding Drives</label>
+                    <label><input type="checkbox" name="interest" value="Events"> Adoption Events</label>
+                    <label><input type="checkbox" name="interest" value="Social Media"> Social Media and Awareness</label>
+                    <label><input type="checkbox" name="interest" value="Fundraising"> Fundraising</label>
+                </div>
+
+            </fieldset>
+
+            <!-- AVAILABILITY -->
+            <fieldset>
+
+                <legend>🕒 Availability</legend>
+
+                <p class="form-question">When are you available?</p>
+
+                <div class="option-group">
+                    <label><input type="radio" name="availability" value="Weekdays"> Weekdays</label>
+                    <label><input type="radio" name="availability" value="Weekends"> Weekends</label>
+                    <label><input type="radio" name="availability" value="Both"> Both</label>
+                </div>
+
+                <label for="time">Preferred Time Slot:</label>
+
+                <select id="time" name="time">
+                    <option value="">Select a time slot</option>
+                    <option value="Morning">Morning</option>
+                    <option value="Afternoon">Afternoon</option>
+                    <option value="Evening">Evening</option>
+                </select>
+
+            </fieldset>
+
+            <!-- EXPERIENCE -->
+            <fieldset>
+
+                <legend>🌱 Experience</legend>
+
+                <p class="form-question">How would you describe your experience?</p>
+
+                <div class="option-group">
+                    <label><input type="radio" name="experience" value="Beginner"> Beginner</label>
+                    <label><input type="radio" name="experience" value="Some"> Some Experience</label>
+                    <label><input type="radio" name="experience" value="Experienced"> Experienced</label>
+                </div>
+
+                <label for="hours">Hours per Week:</label>
+
+                <input type="range" id="hours" name="hours"
+                       min="1" max="20" value="5">
+
+                <p class="range-note">
+                    Choose between 1 and 20 hours per week.
+                </p>
+
+            </fieldset>
+
+            <!-- MESSAGE -->
+            <fieldset>
+
+                <legend>✉️ Your Message</legend>
+
+                <label for="message">
+                    Why do you want to volunteer with PawCare?
+                </label>
+
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Tell us why you want to help animals..."></textarea>
+
+            </fieldset>
+
+            <!-- AGREEMENT -->
+            <div class="volunteer-agreement">
+
+                <label>
+                    <input type="checkbox" name="agreement"
+                           value="Agreed" required>
+                    I agree to follow the safety guidelines provided by PawCare.
+                </label>
+
+            </div>
+
+            <!-- FORM BUTTONS -->
+            <div class="volunteer-form-buttons">
+
+                <input type="submit" value="Register Now 🐾">
+                <input type="reset" value="Reset Form">
+
+            </div>
+
+        </form>
+
+        <p class="volunteer-form-note">
+            Thank you for choosing to make a difference.
+            Every paw needs a helping hand! 🐶🐱
+        </p>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>Contact us: pawcare@gmail.community</p>
+        <p>Made with ❤️ for animals</p>
+        <p>© 2026 PawCare. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
+

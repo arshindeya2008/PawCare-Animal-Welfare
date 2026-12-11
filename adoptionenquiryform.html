@@ -1,0 +1,233 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PawCare | Adoption Enquiry Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="adoption-form-page">
+    <header class="header">
+
+        <div class="navbar">
+
+            <a href="PAWCARE.HTML" class="logo">
+                <img src="logo.jpeg" alt="PawCare Logo" width="50" height="50">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="PAWCARE.HTML">Home</a></li>
+                <li><a href="adopt.html" class="active">Adopt 🐶</a></li>
+                <li><a href="rescue.html">Rescue 🐾</a></li>
+                <li><a href="volunteer.html">Volunteer 💚</a></li>
+            </ul>
+        </div>
+    </header>
+    <main class="adoption-form-container">
+        <section class="section">
+
+            <h1>🐾 PawCare Adoption Enquiry</h1>
+
+            <h2>Give a Loving Home to a Friend ❤️</h2>
+
+            <p>
+                Thank you for choosing adoption!
+                Every animal deserves a safe and loving home.
+                Please complete the form below to tell us
+                about yourself and the pet you are interested in.
+            </p>
+
+        </section>
+        <section class="section">
+
+            <form action="thanks.html" method="get">
+
+
+                <fieldset>
+
+                    <legend>👤 Your Details</legend>
+
+                    <label for="fullname">Full Name:</label>
+
+                    <input type="text"
+                           id="fullname"
+                           name="fullname"
+                           placeholder="Enter your name"
+                           required>
+
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="Enter phone number"
+                           required>
+                    <br><br>
+                    <label for="city">City:</label>
+
+                    <input type="text"
+                           id="city"
+                           name="city"
+                           placeholder="Enter your city"
+                           required>
+
+                    <br><br>
+                </fieldset>
+              <br>
+                <fieldset>
+
+                    <legend>🐶 Adoption Details</legend>
+
+                    <label for="pet_type">Pet Type:</label>
+
+                    <select id="pet_type" name="pet_type" required>
+
+                        <option value="">Select Pet Type</option>
+                        <option value="Dog">Dog 🐶</option>
+                        <option value="Cat">Cat 🐱</option>
+
+                    </select>
+
+                    <br><br>
+
+                    <label for="pet_name">Pet You Are Interested In:</label>
+
+                    <select id="pet_name" name="pet_name" required>
+
+                        <option value="">Select a Pet</option>
+                        <option value="Bruno">Bruno</option>
+                        <option value="Luna">Luna</option>
+                        <option value="Rocky">Rocky</option>
+                        <option value="Daisy">Daisy</option>
+                        <option value="Misty">Misty</option>
+                        <option value="Simba">Simba</option>
+                        <option value="Oreo">Oreo</option>
+                        <option value="Cleo">Cleo</option>
+
+                    </select>
+
+                    <br><br>
+
+                    <label for="home_type">Home Type:</label>
+
+                    <select id="home_type" name="home_type" required>
+
+                        <option value="">Select Home Type</option>
+                        <option value="Apartment">Apartment</option>
+                        <option value="House">House</option>
+
+                    </select>
+
+                    <br><br>
+
+                    <input type="checkbox"
+                           id="other_pets"
+                           name="other_pets"
+                           value="yes">
+
+                    <label for="other_pets">
+                        I already have other pets at home 🐾
+                    </label>
+
+                    <br><br>
+
+                    <label for="visit_date">Preferred Visit Date:</label>
+
+                    <input type="date"
+                           id="visit_date"
+                           name="visit_date"
+                           required>
+
+                    <br><br>
+
+                </fieldset>
+
+
+                <br>
+
+
+                <!-- MESSAGE -->
+
+                <fieldset>
+
+                    <legend>💌 Your Message</legend>
+
+                    <label for="message">
+                        Why do you want to adopt?
+                    </label>
+
+                    <br><br>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              cols="40"
+                              placeholder="Write your reason here..."
+                              required></textarea>
+
+                    <br><br>
+
+                    <input type="checkbox"
+                           id="home_visit"
+                           name="home_visit"
+                           value="accepted"
+                           required>
+
+                    <label for="home_visit">
+                        I agree to a home visit by the PawCare team.
+                    </label>
+                    <br><br>
+                </fieldset>
+                <br>
+                <div class="form-buttons">
+
+                    <input type="submit" value="Submit Enquiry 🐾">
+
+                    <input type="reset" value="Reset Form">
+
+                </div>
+
+            </form>
+        </section>
+        <section class="section">
+            <h2>💚 A Forever Promise</h2>
+            <p>
+                Adoption is a lifelong responsibility.
+                Give your new companion proper food,
+                shelter, medical care, attention and love.
+                Together, let's make every adoption a happy story!
+            </p>
+            <a href="adopt.html" class="back-button">
+                ← Back to Adoption Page
+            </a>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>🐾 PawCare – Every Animal Deserves Love and Care 🐾</p>
+        <p>
+            Contact:
+            <a href="mailto:pawcare@gmail.community">
+                pawcare@gmail.community
+            </a>
+        </p>
+
+        <p>Made with ❤️ for animals.</p>
+        <p>© 2026 PawCare. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+
